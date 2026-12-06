@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Noto Sans Thai', system-ui, sans-serif;
+  color-scheme: dark;
+  background: #000000;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  background: #E7ECF4;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: #000000;
+  color: #F5F5F7;
+  transition: background-color 220ms ease, color 220ms ease;
+}
+
+:root[data-theme="light"] body {
+  background: #E7ECF4;
+  color: #1D1D1F;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  background: rgba(118, 118, 128, 0.22);
+  padding: 4px 10px;
+  font-size: 11px;
+  color: #AEAEB2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
